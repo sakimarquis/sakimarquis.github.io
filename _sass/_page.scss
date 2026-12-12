@@ -400,6 +400,44 @@
   text-transform: uppercase;
 }
 
+/* Superscript marker that shows a note on hover / focus / tap */
+.hover-note {
+  position: relative;
+  cursor: help;
+
+  > sup {
+    color: $link-color;
+  }
+
+  .hover-note__text {
+    display: none;
+    position: absolute;
+    z-index: 20;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 22em;
+    padding: 0.6em 0.8em;
+    font-size: $type-size-6;
+    line-height: 1.5;
+    font-weight: normal;
+    text-align: left;
+    color: $text-color;
+    background: $background-color;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    cursor: auto;
+  }
+
+  &:hover .hover-note__text,
+  &:focus .hover-note__text,
+  &:focus-within .hover-note__text {
+    display: block;
+  }
+}
+
 /* Inline video toggle next to a paper link */
 .paper-video {
   summary {

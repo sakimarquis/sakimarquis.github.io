@@ -10,13 +10,13 @@ redirect_from:
 
 # Intelligence in how priors shape learning
 
-I am a postdoc with [James Evans](https://sociology.uchicago.edu/directory/james-evans) at the University of Chicago, studying how priors in humans, LLMs, and scientific communities shape the way each explores hypothesis space.
+I am a postdoc with [James Evans](https://sociology.uchicago.edu/directory/james-evans) at the University of Chicago. I want to understand how priors in humans, LLMs, and scientific communities shape the way each explores hypothesis space.
 
-Humans observe sparse and ambiguous data, yet from it they develop powerful internal models to make inferences about the world. LLMs not only generalize to novel tasks from a few in-context examples; their still poorly understood priors also guide their reasoning into spaces humans have not explored. Both humans and LLMs have good priors that make their learning and search efficient (Of course, as [the bitter lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) claims, search and learning can scale by using massive amounts of computation. But we might not want monkeys at typewriters to do it, or at least we should give them some tokens.)
+Humans observe sparse and ambiguous data, yet from it they develop powerful internal models to make inferences about the world. Likewise, LLMs can not only generalize to novel tasks from a few in-context examples, but also reason into spaces humans have not explored. Both humans and LLMs rely on strong priors to guide learning and search efficiently.{::nomarkdown}<span class="hover-note" tabindex="0"><sup>1</sup><span class="hover-note__text">Of course, as <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">the bitter lesson</a> claims, search and learning can scale by using massive amounts of computation. But we might not want monkeys at typewriters to do it, or at least we should give them some tokens.</span></span>{:/} How these priors work, however, remains poorly understood.
 
-Seen this way, science is also prior-guided learning and search. The knowledge it produces is jointly constrained by the structure of the world and the structure of the human mind. How, then, can we describe the space of all possible forms of knowledge (perhaps with [a universal grammar of knowledge](https://www.pnas.org/doi/abs/10.1073/pnas.0802631105))?
+Science is also prior-guided learning and search. The knowledge it produces is jointly constrained by the structure of the world and the structure of the human mind. How can we describe the space of all possible forms of knowledge{::nomarkdown}<span class="hover-note" tabindex="0"><sup>2</sup><span class="hover-note__text">Perhaps with <a href="https://www.pnas.org/doi/abs/10.1073/pnas.0802631105">a universal grammar of knowledge</a>.</span></span>{:/}?
 
-I work on understanding intelligence through the structure of priors: what makes a good prior (inductive bias), how priors constrain and guide learning and search in individuals, models, and communities, and how to shape knowledge so that it fits the human mind.
+I work on understanding intelligence through the structure of priors: what makes a good prior{::nomarkdown}<span class="hover-note" tabindex="0"><sup>3</sup><span class="hover-note__text">Inductive bias.</span></span>{:/}, how priors constrain and guide learning and search in individuals, models, and communities, and how to shape knowledge so that it fits the human mind.
 
 Some of my work (some with 5-minute videos walking through the main results):
 
